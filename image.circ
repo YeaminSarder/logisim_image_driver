@@ -183,9 +183,6 @@
       <a name="incoming" val="24"/>
       <a name="spacing" val="2"/>
     </comp>
-    <comp lib="0" loc="(980,1310)" name="Probe">
-      <a name="appearance" val="NewPins"/>
-    </comp>
     <comp lib="1" loc="(530,1550)" name="NOR Gate">
       <a name="size" val="30"/>
     </comp>
@@ -217,7 +214,7 @@
       <a name="cursor" val="No Cursor"/>
       <a name="height" val="256"/>
       <a name="reset" val="Synchronous"/>
-      <a name="scale" val="4"/>
+      <a name="scale" val="1"/>
       <a name="width" val="256"/>
     </comp>
     <wire from="(1000,1040)" to="(1000,1660)"/>
@@ -271,7 +268,5 @@
     <wire from="(840,1270)" to="(920,1270)"/>
     <wire from="(940,1210)" to="(1050,1210)"/>
     <wire from="(940,1210)" to="(940,1220)"/>
-    <wire from="(940,1220)" to="(980,1220)"/>
-    <wire from="(980,1220)" to="(980,1310)"/>
   </circuit>
 </project>
